@@ -1,0 +1,29 @@
+# Generated database files (regenerate with Final_project_generate_data.R)
+*.duckdb
+*.duckdb.wal
+*.wal
+
+# R / RStudio temporary files
+.Rhistory
+.RData
+.Rdata
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+.Rapp.history
+
+# OS / editor temporary files
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+*.swp
+~$*
+
+# Secrets and credentials
+.env
+.Renviron
+*.pem
+*.key
+credentials*
+secrets*

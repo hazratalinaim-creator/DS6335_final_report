@@ -66,7 +66,7 @@ dbGetQuery(con, "
       ON a.patient_id=p.patient_id
       WHERE a.patient_id IS NULL
       ")
-# in INNER JOIN, it keeps only rows that matches from both tables here the patient_id column is used to match. In LEFT JOIN,  it keeps all rows
+# In INNER JOIN, it keeps only rows that matches from both tables here the patient_id column is used to match. In LEFT JOIN,  it keeps all rows
 # from patients and only the rows from appointments that matches with the rows of patients. Since we were intended to count the dis similarities
 # we have to use LEFT JOIN, otherwise in INNER JOIN  these rows will be excluded. 
 
@@ -118,7 +118,7 @@ SELECT c.*
  
 
 #h
-tm=dbGetQuery(con,"
+dbGetQuery(con,"
     SELECT c.clinic_name, a.visit_type 
     FROM clinics as c
     CROSS JOIN (SELECT DISTINCT visit_type FROM appointments) as a
@@ -230,3 +230,4 @@ dbExecute(con,"
 dbExecute(con," DROP TABLE IF EXISTS action_log")
 
 dbDisconnect(con)
+
